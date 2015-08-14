@@ -1,0 +1,1 @@
+Casanova meta-compiler is an open-source project made for research. You are free to use, redistribute, and otherwise make your own the project for personal, commercial, and academic use.
