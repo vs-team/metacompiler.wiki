@@ -5,12 +5,12 @@ This manner of proceeding along simple derivation rules in order to build up com
 In this course we study thus derivation rules as a powerful and important tool to define and process the rules of complex systems from a high level of abstraction and with great notational simplicity.
 
 
-The full description of the course, alas in Dutch, is [file:Modulewijzer TINWIS07.pdf].
+The full description of the course, alas in Dutch, is in this [modulewijzer](https://github.com/vs-team/metacompiler/blob/master/Course%20materials/Modulewijzer/Modulewijzer%20TINWIS07.pdf).
 
 
 
-The course does not have slides, but rather a reader ([file:inference systems - dictaat.pdf]) which as of time of publication is not fully finished.
+The course does not have slides, but rather a [reader](https://github.com/vs-team/metacompiler/blob/master/Course%20materials/Dictaat/build/Inference%20systems%20-%20dictaat.pdf) which as of time of publication is not fully finished.
 
-The last lecture, which draws a connection between the topics seen so far and fragments of computability, is the only one for which slides ([file:WIS7 - last lecture.pdf]) have been made available.
+The last lecture, which draws a connection between the topics seen so far and fragments of computability, is the only one for which [slides](https://github.com/vs-team/metacompiler/blob/master/Course%20materials/Last%20lecture%20-%20notions%20of%20computability/WIS7%20-%20last%20lecture.pdf) have been made available.
 
-A logical languages-inspired interpreter ([file:Deduction engine.zip]) can also be used to tinker with logical systems in order to get real-time feedback.
+The current release of the [interpreter](https://github.com/vs-team/metacompiler/blob/master/Course%20materials/Deduction%20engine.zip) can be used to tinker with logical systems in order to get real-time feedback.
