@@ -1,1 +1,3 @@
-...
+The meta-compiler uses deduction rules to define computations. This, integrated with strong pattern-matching facilities, make it very easy to manipulate the semantics of programming languages. Our goal is to make the meta-compiler powerful enough to define the next generation of our game-development programming language, Casanova, with a runtime performance that is comparable to that of the hand-written compiler. Longer term, we plan on having the language capable of significant optimization through static analysis and profiling of the generated code.
+
+Our usage of the language extends into [one of the advanced mathematics courses at Hogeschool Rotterdam](https://github.com/vs-team/metacompiler/wiki/Logic-programming-course-@-Hogeschool-Rotterdam).
