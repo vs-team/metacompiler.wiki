@@ -1,4 +1,4 @@
-In logic deduction rules are defined as rules that derive a proposition from a series of other propositions. The propositions from which the result is derived are known as _premises_, and the resulting proposition is known as the _conclusion_: the conclusion is _concluded_ or _derived_ from the premises. 
+In logic deduction rules derive a proposition from a series of other propositions. The propositions from which the result is derived are known as _premises_, and the resulting proposition is known as the _conclusion_: the conclusion is _concluded_ or _derived_ from the premises. 
 
 This manner of proceeding along simple derivation rules in order to build up complex reasoning phenomena can be applied to an impressively long list of subjects: from traditional artificial intelligence, parsing, mathematical proofs to type systems and the semantics of programming languages.
 
